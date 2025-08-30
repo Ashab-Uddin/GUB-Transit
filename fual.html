@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fuel Expense Entry</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><h1>⛽ Fuel Expense Entry</h1></header>
+<main>
+  <section>
+    <form method="POST" action="add-fuel.php">
+      <label for="bus_id">Bus ID:</label><br>
+      <input type="number" name="bus_id" required><br><br>
+
+      <label for="provider_id">Fuel Provider ID:</label><br>
+      <input type="number" name="provider_id" required><br><br>
+
+      <label for="refill_date">Refill Date:</label><br>
+      <input type="date" name="refill_date" required><br><br>
+
+      <label for="litres">Litres:</label><br>
+      <input type="number" name="litres" step="0.01"><br><br>
+
+      <label for="price">Price per Litre:</label><br>
+      <input type="number" name="price" step="0.01"><br><br>
+
+      <label for="remarks">Remarks:</label><br>
+      <textarea name="remarks" rows="2"></textarea><br><br>
+
+      <button type="submit">Submit Entry</button>
+    </form>
+  </section>
+</main>
+</body>
+</html>
